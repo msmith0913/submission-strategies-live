@@ -47,8 +47,8 @@
       <div class="column">
   <p>Jump to:
   <ul>
-    <li><a href="#ThomasArundel">Thomas Arundel, Archbishop of York</a></li>
-    <li><a href="#WilliamArundel">William Arundel</a></li></ul></p>
+    <li><a href="/people/Arundel.php#ThomasArundel">Thomas Arundel, Archbishop of York</a></li>
+    <li><a href="/people/Arundel.php#WilliamArundel">William Arundel</a></li></ul></p>
   <h4>Futher reading on the Arundel family</h4>
   <p>C. Given-Wilson, "Wealth and Credit, Public and Private: The Earls of Arundel 1306-1397," <i>English Historical Review</i> 106, no. 418 (1991): 1-26.</p>
 </div>
@@ -99,6 +99,7 @@
   <h4>Further Reading</h4>
     <p>Margaret Aston, <i>Thomas Arundel: A Study of Church Life in the Reign of Richard II</i> (Oxford: Clarendon Press, 1967).</p>
     <p>Richard G. Davies, “Thomas Arundel as Archbishop of Canterbury, 1396-1414,” <i>Journal of Ecclesiastical History</i> 24, no. 1 (1973): 9-21.</p>
+    <p>Richard G. Davies, "Richard II and the Church," in Anthony Goodman and James L. Gillespie, eds., <i>Richard II: The Art of Kingship</i> (Oxford: Clarendon Press, 1999): 93-106.</p>
     <p>Jonathan Hughes, "Arundel [Fitzalan], Thomas (1353-1414)" in <i>ODNB</i></p>
     <p>Powicke and Fryde, <i>Handbook of British Chronology</i></p>
     <p>Michael Wilks, “Thomas Arundel of York: The Appellant Archbishop,” in <i>Life and Thought in the Northern Church</i>, ed. Diana Wood (Rochester, NY: Ecclesiastical History Society, 1999): 57-86. </p>

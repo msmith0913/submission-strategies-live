@@ -87,7 +87,7 @@
   <h4>Location</h4>
   <p><a href="/places/OldStPaulCath.php">Old St. Paul's Cathedral, London</a></p>
   <h4>Further Reading</h4>
-<p>R.G. Davies, <a href="https://doi.org/10.1093/ref:odnb/3300">"Braybrooke [Braybroke], Robert,"</a> <i>Oxford Dictionary of National Biography</i></p>
+<p>R.G. Davies, <a href="https://doi.org/10.1093/ref:odnb/3301">"Braybrooke [Braybroke], Robert,"</a> <i>Oxford Dictionary of National Biography</i></p>
 <p><a href="https://en.wikipedia.org/wiki/Robert_Braybrooke">"Robert Braybrooke"</a>, Wikipedia</p>
       <br/>
   <h2>Contributors</h2>

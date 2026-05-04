@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="title" content="Instrument 1: The Submission of John MacDonald"
   <meta name="author" content="Margaret K. Smith">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Instrument 3: The Submission of Donnchadh O'Byrne</title>

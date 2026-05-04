@@ -61,8 +61,6 @@
   <h4>How was it located?</h4>
   <p>John Boor was dean of the royal household chapel. St. Stephen's served that function throughout the reigns of Richard II.</p>
   <h4>Sources and Further Reading</h4>
-  <p>Elizabeth C. Biggs, <i>St Stephen's College, Westminster: A Royal Chapel and English Kingship, 1348-1548</i> (Woodbridge, UK: Boydell and Brewer, 2020).</p>
-  <p><a href="">St. Stephen's Chapel, Westminster: Visual and Political Culture, 1292-1941</a>, virtualststephens.org.uk</p>
   <p><a href="https://archives.history.ac.uk/richardII/chapel.html">"Chapel goods,"</a> <i>Richard II's Treasure</i></p>
   <p><a href="https://www.parliament.uk/about/living-heritage/building/palace/ststephenschapel/medievalststephens/using-medieval-chapel/kings-at-st-stephens/">"Kings at St Stephen's,"</a> <i>UK Parliament Living Heritage</i></p>  <br/>
   <h2>Contributors</h2>

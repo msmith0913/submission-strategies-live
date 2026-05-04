@@ -71,16 +71,22 @@
 </div>
 <br/>
 <div style="display: flex; justify-content: center; align-items: center;">
-<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Expand Primary Sources, 1350-1450</h3></button>
+<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Click to Expand Primary Sources, 1350-1450</h3></button>
 </div>
 <div id="source" style="display: none;">
   <h4>Full bibliographic information is available on the <a href="/instruments.php">Sources page</a></h4>
-<h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.7: Mortimer came to Ireland with great powers, as Lord Justice; whereupon the Irish nobility repaired to pay their court to him, and among others the Roydamna of Ireland, i.e. Niall O'Neill, O'Hanlon, O'Farrell, O'Reilly, O'Molloy, Mageoghegan, and the Sinnach Fox, with many other nobles.</a></h5>
-<h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.8: Art Magennis, Lord of Iveagh, in Ulidia, was treacherously taken prisoner in the house of Mortimer. After this the Irish and many of the English stood very much in awe of him Mortimer; and, seeing themselves at his mercy, they resolved not to cultivate any familiarity with him.</a></h5>
-<h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.14: An army was led by Mortimer into Ulster, and many fortresses and towns were destroyed by him on that occasion, including both lay and ecclesiastical buildings, as Urnaidhe, Donaghmore, Errigal, Clogher, &c.</a></h5>
-<h5><strong>1381</strong> | <a href="">CELT: Annals of the Four Masters 1381.8: The castle of Athlone was taken by the Earl (Mortimer), and the son of Richard an-t-Sonnaigh was killed in it.</a></h5>
-<h5><strong>1381</strong> | <a href="">CELT: Annals of the Four Masters 1381.13: Sir Edmond Mortimer, Lord of the English of Ireland, died.</a></h5>
-<h5><strong>1395</strong> | <a href="">CELT: Annals of the Four Masters 1395.13: The King of England departed from Ireland in May, after a great number of the English and Irish chiefs of Ireland had gone into his house; and Mortimer was left by the King in Ireland as his representative. Although Mac Murrough had gone into the King's house, he did not afterwards keep faith with him.</a></h5>
+  <h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.7</a></h5>
+    <p>Mortimer came to Ireland with great powers, as Lord Justice; whereupon the Irish nobility repaired to pay their court to him, and among others the Roydamna of Ireland, i.e. Niall O'Neill, O'Hanlon, O'Farrell, O'Reilly, O'Molloy, Mageoghegan, and the Sinnach Fox, with many other nobles.</p>
+  <h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.8</a></h5>
+    <p>Art Magennis, Lord of Iveagh, in Ulidia, was treacherously taken prisoner in the house of Mortimer. After this the Irish and many of the English stood very much in awe of him Mortimer; and, seeing themselves at his mercy, they resolved not to cultivate any familiarity with him.</p>
+  <h5><strong>1380</strong> | <a href="">CELT: Annals of the Four Masters 1380.14</a></h5>
+    <p>An army was led by Mortimer into Ulster, and many fortresses and towns were destroyed by him on that occasion, including both lay and ecclesiastical buildings, as Urnaidhe, Donaghmore, Errigal, Clogher, &c.</p>
+  <h5><strong>1381</strong> | <a href="">CELT: Annals of the Four Masters 1381.8</a></h5>
+    <p>The castle of Athlone was taken by the Earl (Mortimer), and the son of Richard an-t-Sonnaigh was killed in it.</p>
+  <h5><strong>1381</strong> | <a href="">CELT: Annals of the Four Masters 1381.13</a></h5>
+    <p>Sir Edmond Mortimer, Lord of the English of Ireland, died.</p>
+  <h5><strong>1395</strong> | <a href="">CELT: Annals of the Four Masters 1395.13</a></h5>
+    <p>The King of England departed from Ireland in May, after a great number of the English and Irish chiefs of Ireland had gone into his house; and Mortimer was left by the King in Ireland as his representative. Although Mac Murrough had gone into the King's house, he did not afterwards keep faith with him.</p>
 </div>
 <script>
 function sourceexpand() {

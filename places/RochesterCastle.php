@@ -31,6 +31,7 @@
     <?php include "../header.html" ?>
 </header>
   <h1>Rochester Castle</h1>
+  <h3>Rochester, England</h3>
   <h4>Associated People</h4>
     <p><a href="/people/Arundel.php#WilliamArundel">William Arundel</a></p>
   <h4>Coordinates:</h4><p>51.38989748942007, 0.5014839976535792</p>

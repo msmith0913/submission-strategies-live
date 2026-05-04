@@ -70,7 +70,7 @@
 </div>
 <br/>
 <div style="display: flex; justify-content: center; align-items: center;">
-<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Expand Primary Sources, 1350-1450</h3></button>
+<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Click to Expand Primary Sources, 1350-1450</h3></button>
 </div>
 <div id="source" style="display: none;">
 <h4>Full bibliographic information is available on the <a href="/instruments.php">Sources page</a></h4>
@@ -107,6 +107,7 @@
   <p><a href="/places/StPatrickCathDub.php">St. Patrick's Cathedral</a></p>
   <h4>Further Reading</h4>
   <p>David Beresford, <a href="https://www.dib.ie/biography/waldby-robert-a8839">"Waldby, Robert,"</a> <i>Dictionary of Irish Biography</i>.</p>
+  <p>Richard G. Davies, "Richard II and the Church," in Anthony Goodman and James L. Gillespie, eds., <i>Richard II: The Art of Kingship</i> (Oxford: Clarendon Press, 1999): 93-106.</p>
   <p>R.N. Swanson, <a href="https://doi.org/10.1093/ref:odnb/28432">"Waldby, Robert,"</a> in <i>Oxford Dictionary of National Biography</i></p>
     <br/>
   <h2>Contributors</h2>

@@ -69,7 +69,7 @@
 </div>
 <br/>
 <div style="display: flex; justify-content: center; align-items: center;">
-<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Expand Primary Sources, 1350-1450</h3></button>
+<button onclick="sourceexpand()" style="text-align: center;"><h3 style="color: white;">Click to Expand Primary Sources, 1350-1450</h3></button>
 </div>
 <div id="source" style="display: none;">
 <h4>Full bibliographic information is available on the <a href="/instruments.php">Sources page</a></h4>
@@ -119,7 +119,7 @@
   <p><a href="/places/CoityCastle.php">Coity Castle</a></p>
   <h4>Further Reading</h4>
   <p>Ray Caple et al, <a href="https://valeofglamorgan.gov.uk/files/Living/Planning/Policy/County_Treasures/St_Athan.pdf"><i>Vale of Glamorgan County Treasures: St Athan</i></a> (Vale of Glamorgan Council, 2007).</p>
-  <p>Ralph A. Griffiths, "Owain Glyndŵr and the siege of Coity Castle, 1404-1405,"" <i>Morgannwg transactions of the Glamorgan Local History Society</i> 45 (2001): .</p>
+  <p>Ralph A. Griffiths, <a href="https://journals.library.wales/view/1169834/1175103/12#?xywh=-683%2C208%2C4302%2C2838">"Owain Glyndŵr and the siege of Coity Castle, 1404-1405,"</a> <i>Morgannwg transactions of the Glamorgan Local History Society</i> 45 (2001): 5-28.</p>
     <br/>
   <h2>Contributors</h2>
     <p>Margaret K. Smith</p>

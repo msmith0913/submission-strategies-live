@@ -32,7 +32,7 @@
 </header>
 
   <h1>Lichfield Cathedral</h1>
-  <h3 style="text-align: center;"><a href="https://www.logainm.ie/en/1416766">Lichfield, Staffordshire</a></h3>
+  <h3 style="text-align: center;>Lichfield, Staffordshire</h3>
   <h4>Associated People</h4>
     <p><a href="/people/Bekirton.php">Henry Bekirton</a></p>
   <h4>Coordinates:</h4><p>52.68563576496434, -1.8303309315376164</p>
